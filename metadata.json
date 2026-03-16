@@ -1,0 +1,5 @@
+{
+  "name": "3D Maze Escape",
+  "description": "A first-person 3D maze escape game with random generation and raycasted graphics.",
+  "requestFramePermissions": []
+}
